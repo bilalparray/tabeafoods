@@ -1,0 +1,140 @@
+﻿<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabea Foods | Kashmiri Anchar</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff6df;color:#123e31;font:17px Arial,sans-serif}
+header,main,footer{display:flex;align-items:center;justify-content:space-between;padding:0 6vw}
+header{height:86px;border-bottom:1px solid #16423230}
+strong{font:bold clamp(23px,2.6vw,40px) Georgia;letter-spacing:-.05em}
+strong span{color:#cf3920;margin-right:7px}
+button{cursor:pointer;color:inherit;background:none;border:none;font:bold 16px Arial}
+.contact{border:1.5px solid;border-radius:40px;padding:12px 19px}
+main{gap:5vw;padding-block:5vw;max-width:1600px;margin:auto}
+img{width:48%;border-radius:48% 48% 22px 22px;outline:1px solid #fff6df;outline-offset:-9px}
+small{font-weight:bold;letter-spacing:.16em;font-size:12px}
+small:before{content:"";display:inline-block;width:37px;border-top:2px solid #d63b20;vertical-align:middle;margin-right:12px}
+h1{font:bold 8vw/.92 Georgia;letter-spacing:-.065em;margin:24px 0}
+em{color:#c9361e}
+p{line-height:1.55;max-width:420px;font-size:clamp(17px,1.4vw,22px)}
+.order,.count{display:flex;align-items:center;gap:12px}
+.order{margin-top:18px;flex-wrap:wrap}
+.count,.buy{border-radius:36px;height:58px}
+.count{border:1px solid;gap:0}
+.count button{width:43px;height:100%;font-size:23px}
+output{min-width:24px;text-align:center;font-weight:bold}
+.buy{background:#144936;color:white;padding:0 24px}
+.buy:hover,.contact:hover{background:#b72c14;color:white}
+button:disabled{opacity:.4;cursor:default}
+footer{background:#ffbf39;padding-block:22px;font:bold clamp(16px,2vw,28px) Georgia;gap:10px;text-align:center}
+footer span{color:#ad301b}
+@media(max-width:760px){
+header{height:70px}
+.contact{font-size:14px;padding:10px}
+main{flex-direction:column;padding-block:36px;gap:32px}
+section,img{width:100%}
+h1{font-size:17vw;margin:18px 0}
+.order{margin-top:22px}
+.buy{padding:0 15px;font-size:14px}
+footer{padding-inline:3vw}
+}
+html{scroll-behavior:smooth}
+nav{display:flex;gap:26px}
+a{color:inherit;text-decoration:none;font-weight:bold}
+nav a:hover,summary:hover{color:#c9361e}
+.band{padding:6vw;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6vw}
+.story{background:#164936;color:#fff6df}
+.story img{width:100%;aspect-ratio:1.6;object-fit:cover;object-position:bottom;border-radius:22px}
+h2{font:bold clamp(38px,5vw,76px)/1 Georgia;letter-spacing:-.05em;margin:20px 0}
+h3{font:bold 28px Georgia;margin:12px 0}
+.band p,.ideas p{max-width:550px}
+.ideas,.steps{text-align:center;padding:6vw}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+article{padding:30px;border-radius:24px;background:#ffdc79}
+article:nth-child(2){background:#ffc6aa}
+article:nth-child(3){background:#bce1ce}
+article b{font-size:46px}
+.steps{background:#f9e6c6}
+.steps article{background:transparent;padding:0 12px}
+.steps b{font:italic 48px Georgia;color:#bc361b}
+details{border-bottom:1px solid #16423244;padding:20px 0}
+summary{cursor:pointer;font:bold 20px Georgia}
+.end{background:#bf361d;color:#fff6df;padding:5vw;text-align:center}
+.end a{display:inline-block;background:#fff6df;color:#164936;padding:18px 28px;border-radius:40px}
+@media(max-width:900px){nav{display:none}.cards,.band{grid-template-columns:1fr}.band,.ideas,.steps,.end{padding-block:52px}.cards{gap:16px}.ideas p,.steps p{margin-inline:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<header id="top"><strong><span>✿</span>Tabea Foods</strong><nav><a href="#story">Our story</a><a href="#serve">Serving ideas</a><a href="#how">How to order</a><a href="#faq">FAQs</a></nav><button class="contact" id="contact">Contact us ↗</button></header>
+<main id="order">
+<section>
+<small>FROM THE KASHMIR VALLEY</small>
+<h1>Kashmiri<br><em>Anchar</em></h1>
+<p>A tangy, spicy crunch for your everyday meals. Spoon it alongside dal and rice or tuck it into a warm paratha.</p>
+<strong>₹299</strong> / 500 g jar
+<div class="order">
+<div class="count" role="group" aria-label="Number of jars">
+<button id="minus" aria-label="Remove a jar" disabled>−</button>
+<output id="quantity" aria-label="Jars">1</output>
+<button id="plus" aria-label="Add a jar">+</button>
+</div>
+<button class="buy" id="buy">Order on WhatsApp ↗</button>
+</div>
+</section>
+<img src="anchar.png" alt="Illustration of Tabea Foods Kashmiri Anchar in the Kashmir valley">
+</main>
+<footer>Tangy <span>✿</span> Spicy <span>✿</span> Crunchy <span>✿</span> Full of flavour</footer>
+<section class="band story" id="story">
+<img src="anchar.png" alt="Illustrated Kashmiri pickle with red chillies and garlic" loading="lazy">
+<div><small>OUR STORY</small>
+<h2>A little Kashmir at your table.</h2>
+<p>At Tabea Foods, we make Kashmiri Anchar, the pickle you reach for when a plate of rice needs a little heat.</p>
+<p>Our inspiration comes from the everyday Kashmiri table, where a spoonful of pickle brings a sharp, spicy bite to a simple meal.</p>
+</div></section>
+<section class="ideas" id="serve">
+<small>SERVING IDEAS</small><h2>Three ways to enjoy it</h2>
+<div class="cards">
+<article><b aria-hidden="true">🍚</b><h3>Dal &amp; rice</h3><p>Keep a spoonful on the side and mix a little into each bite of warm rice.</p></article>
+<article><b aria-hidden="true">🫓</b><h3>Paratha rolls</h3><p>Spread a thin layer over a hot paratha, add sliced onions and roll it up.</p></article>
+<article><b aria-hidden="true">🥪</b><h3>Toasted sandwiches</h3><p>Chop a few pieces of anchar and fold them into a mashed potato filling before toasting.</p></article>
+</div></section>
+<section class="steps" id="how">
+<small>WHATSAPP ORDERS</small><h2>How to order</h2>
+<div class="cards">
+<article><b>1</b><h3>Choose your jars</h3><p>Use the + and − buttons to select how many 500 g jars you want.</p></article>
+<article><b>2</b><h3>Send your message</h3><p>Tap Order on WhatsApp and send the prepared message with your quantity.</p></article>
+<article><b>3</b><h3>Confirm delivery</h3><p>Share your PIN code in the chat to check delivery options and the final total.</p></article>
+</div></section>
+<section class="band" id="faq">
+<div><small>FAQS</small><h2>Questions about your jar?</h2><button class="contact" id="ask">Ask on WhatsApp ↗</button></div>
+<div>
+<details><summary>How much does a jar cost?</summary><p>One 500 g jar costs ₹299. Check delivery charges with us on WhatsApp.</p></details>
+<details><summary>How spicy is the anchar?</summary><p>Expect a tangy bite with a chilli kick. Start with a small spoonful alongside rice or curd.</p></details>
+<details><summary>Can I order several jars?</summary><p>Yes. Select your quantity above and the WhatsApp message will include the number of jars.</p></details>
+<details><summary>Do you deliver to my area?</summary><p>Send us your PIN code on WhatsApp to check availability and delivery time.</p></details>
+</div></section>
+<section class="end"><h2>Ready for a taste?</h2><a href="#order">Choose your jars ↑</a></section>
+<footer><strong>Tabea Foods</strong><a href="#top">Back to top ↑</a></footer>
+<script>
+const whatsappNumber = "910000000000"; // Demo number, replace before publishing
+const quantity = document.querySelector('#quantity');
+const minus = document.querySelector('#minus');
+let jars = 1;
+function change(delta) {
+  jars += delta;
+  quantity.value = jars;
+  minus.disabled = jars === 1;
+}
+minus.onclick = () => change(-1);
+document.querySelector('#plus').onclick = () => change(1);
+function chat(message) {
+  window.open('https://wa.me/' + whatsappNumber + '?text=' + encodeURIComponent(message), '_blank', 'noopener');
+}
+document.querySelector('#contact').onclick = () => chat('Hello Tabea Foods! I have a question about your Kashmiri Anchar.');
+document.querySelector('#ask').onclick = document.querySelector('#contact').onclick;
+document.querySelector('#buy').onclick = () => chat('Hello Tabea Foods! I would like to order ' + jars + (jars === 1 ? ' jar' : ' jars') + ' of Kashmiri Anchar (500 g each). Could you confirm the price and delivery details?');
+</script>
+</html>
+
+
